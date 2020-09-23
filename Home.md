@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="src/assets/main-menu.png">
+    <img src="assets/logo.png" alt="The logo of Overseer; a dark shield with a green circle in the center">
 </p>
 
 # Overseer
