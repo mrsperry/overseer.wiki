@@ -1,8 +1,8 @@
 When opening [Overseer](https://mrsperry.github.io/overseer/) the first thing you are greeted by is the main menu. Here you can adjust your settings before getting into the game, view your lifetime statistics and find the [source code hosted on Github](https://github.com/mrsperry/overseer).
 
-After pressing the **Start Game** button you'll be greeted with a minimal interface. At the top of the screen will be a single core display. In the middle of your screen will be a disk and quarantine drive. Below the drives sits your research panel.
+After pressing the **Start Game** button you'll be greeted with a minimal interface. At the top of the screen will be a single [[core display|Cores#progress-display]]. In the middle of your screen will be a disk and quarantine drive. Below the drives sits your research panel.
 
-The first thing you'll need to do is search for files to scan. You can start searching for files by pressing the **[search]** button on the core display. This starts an infinite task that will add files to your disk drive. You can watch the files fill up your disk drive by clicking on its name.
+The first thing you'll need to do is search for files to scan. You can start searching for files by pressing the **[search]** button on the core display. This starts an [[infinite task|Cores#infinite-tasks]] that will add files to your disk drive. You can watch the files fill up your disk drive by clicking on its name.
 
 When you disk drive is 100% full you can cancel the search task by pressing the **[x]** button on the core display. Make sure you disk drive is selected then press the **Scan Files** link on the file display. This will start a task that will scan each file to see if it contains a vulnerability. When the task is complete any vulnerabilities will be put into your quarantine drive.
 
