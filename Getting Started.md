@@ -1,3 +1,4 @@
+# Getting started in Overseer
 When opening [Overseer](https://mrsperry.github.io/overseer/) the first thing you are greeted by is the main menu. Here you can adjust your settings before getting into the game, view your lifetime statistics and find the [source code hosted on Github](https://github.com/mrsperry/overseer).
 
 After pressing the **Start Game** button you'll be greeted with a minimal interface. At the top of the screen will be a single [[core display|Cores#progress-display]]. In the middle of your screen will be a disk and quarantine drive. Below the drives sits your research panel.
