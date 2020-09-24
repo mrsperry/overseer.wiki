@@ -6,6 +6,8 @@ When encountering a cryptogram you will be presented with a number of hexadecima
 
 You will need to click on the corresponding hexadecimal number in the alphanumeric grid below in the order the numbers are displayed at the top.
 
+If you select a number out of order from the numbers listed at the top you will fail the hack.
+
 ## Level modifiers
 Each level contains the following modifications:
 
