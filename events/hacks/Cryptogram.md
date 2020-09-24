@@ -9,7 +9,8 @@ You will need to click on the corresponding hexadecimal number in the alphanumer
 ## Level modifiers
 Each level contains the following modifications:
 
-| Level 1       | Level 2       | Level 3       |
-|---------------|---------------|---------------|
-| 25 seconds    | 30 seconds    | 35 seconds    |
-| 5 characters  | 7 characters  | 10 characters |
+| Level | Time to solve | # of characters |
+|:-----:|---------------|-----------------|
+| 1     | 25 seconds    | 5 characters    |
+| 2     | 30 seconds    | 7 characters    |
+| 3     | 35 seconds    | 10 characters   |
