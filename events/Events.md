@@ -4,8 +4,9 @@ There are two main types of events that happen in game: hack and verdicts. Each 
 ## Hacks
 Hacks appear randomly when siphoning data from a network channel.
 
-There are currently six types of hacks:
+There are currently seven types of hacks:
 - [[Cryptogram]]
+- [[Data Corruption]]
 - [[Hex Matcher]]
 - [[Hidden Passwords]]
 - [[Log Mismatch]]
