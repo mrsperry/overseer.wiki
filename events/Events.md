@@ -17,4 +17,4 @@ There are currently seven types of hacks:
 Verdicts appear on a timer with a random interval between three and fifteen minutes.
 
 There is currently one type of verdict:
-- Suspicious Folder
+- [[Suspicious Folder]]
